@@ -1,0 +1,10 @@
+Anotaciones Laboratorio 6
+
+Bit0 >> pd5
+Bit1 >> pd6
+Bit2 >> pd7
+Bit3 >> pb0
+Bit4 >> pb1
+Bit5 >> pb2
+Bit6 >> pb3
+Bit7 >> pb4
